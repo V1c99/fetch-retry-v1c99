@@ -1,6 +1,6 @@
 {
   "name": "@v1c99/fetch-retry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency exponential-backoff retry wrapper around native fetch with jitter, Retry-After, per-attempt timeouts, and AbortSignal support.",
   "type": "module",
   "main": "./index.js",
@@ -42,5 +42,8 @@
   "homepage": "https://github.com/V1c99/fetch-retry-v1c99#readme",
   "engines": {
     "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
