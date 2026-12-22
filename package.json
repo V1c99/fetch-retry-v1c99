@@ -1,0 +1,46 @@
+{
+  "name": "@v1c99/fetch-retry",
+  "version": "1.0.0",
+  "description": "Zero-dependency exponential-backoff retry wrapper around native fetch with jitter, Retry-After, per-attempt timeouts, and AbortSignal support.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "fetch",
+    "retry",
+    "backoff",
+    "exponential-backoff",
+    "jitter",
+    "retry-after",
+    "http",
+    "timeout",
+    "native-fetch"
+  ],
+  "author": "V1c99",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/V1c99/fetch-retry-v1c99.git"
+  },
+  "bugs": {
+    "url": "https://github.com/V1c99/fetch-retry-v1c99/issues"
+  },
+  "homepage": "https://github.com/V1c99/fetch-retry-v1c99#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
